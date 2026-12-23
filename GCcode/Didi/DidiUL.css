@@ -148,6 +148,9 @@ box-shadow: 0 5px 10px -6px #596a85
 .ul--scoresimg {
   content: url(https://grundoscafe.b-cdn.net/items/bd_snowflake_sticky.gif)
 }
+.ul--neogramimg {
+  content: url(https://grundoscafe.b-cdn.net/items/bd_snowflake_evil.gif)
+}
 .ul--neomailimg {
   content: url(https://grundoscafe.b-cdn.net/items/bd_snowflake_wet.gif)
 }
